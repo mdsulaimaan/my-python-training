@@ -1,0 +1,3 @@
+# Exercises
+
+This folder contains learning material and practice resources for Exception Handling.
