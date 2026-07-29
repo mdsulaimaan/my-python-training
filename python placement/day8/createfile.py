@@ -1,0 +1,6 @@
+file=open("student.txt","w")
+file.write("Name: mohammed sulaimaan \n")
+file.write("Age: 28 \n")
+file.write("deptartment:AIDS\n")
+file.close()
+print("File created successfully")

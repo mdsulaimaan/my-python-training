@@ -1,0 +1,6 @@
+file=open("student2.txt","a")
+file.write("Name: mohammed sulaimaan \n")
+file.write("name:albaasith \n")
+file.write("name:sharath \n")
+file.write("name:kumar \n")
+file.close()
